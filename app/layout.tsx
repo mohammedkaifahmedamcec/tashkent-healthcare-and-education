@@ -10,6 +10,8 @@ export const metadata: Metadata = {
   description: "One commitment. Better care, learning and wellbeing.",
 };
 
+
+
 export default function RootLayout({
   children,
 }: {
