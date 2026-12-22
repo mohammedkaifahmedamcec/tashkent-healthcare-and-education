@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; --asm-ink: #092d46; --asm-teal: #079b98; --asm-aqua: #dff4f2; }
+html { scroll-behavior: smooth; }
+body { background: #f7fafb; color: var(--asm-ink); font-family: var(--font-sans), Inter, sans-serif; }
+::selection { background: #079b98; color: #fff; }
+a, button { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #16b9ae; outline-offset: 3px; }
+
+/* Consistent premium healthcare finish across the existing pages. */
+header { box-shadow: 0 8px 30px rgba(7, 39, 59, .07); }
+header a { transition: color .2s ease, background .2s ease, transform .2s ease; }
+main section { scroll-margin-top: 6rem; }
+main h1, main h2 { text-wrap: balance; }
+main p { text-wrap: pretty; }
+main a[class*="rounded-full"], main button { letter-spacing: .035em; }
+main section[class*="bg-med-bg"] { background: linear-gradient(145deg, #f3f9fa 0%, #eaf4f6 100%); }
+main section[class*="bg-med-navy"] { background: linear-gradient(125deg, #082b45 0%, #0b4e65 65%, #087f82 100%); }
+main [class*="shadow-sm"], main [class*="shadow-xl"] { box-shadow: 0 16px 45px rgba(8, 45, 67, .09); }
+main [class*="rounded-2xl"], main [class*="rounded-3xl"] { border-radius: 1.25rem; }
+main img { transition: transform .6s ease, filter .4s ease; }
+main img:hover { filter: saturate(1.06); }
+.about-page { background: #fff; }
+.about-intro { isolation: isolate; }
+.about-intro::after { content: ""; position: absolute; z-index: -1; width: 28rem; height: 28rem; border: 1px solid rgba(255,255,255,.14); border-radius: 50%; right: -7rem; bottom: -16rem; box-shadow: 0 0 0 3rem rgba(255,255,255,.035), 0 0 0 6rem rgba(255,255,255,.025); }
+.about-mission h3, .about-page h3 { letter-spacing: -.02em; }
+input, select, textarea { min-height: 3.1rem; }
+input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 4px rgba(7,155,152,.12); }
+footer { background: linear-gradient(135deg, #082b45, #0a465c 80%, #087f82); }
+
+@layer utilities {
+  .animate-fade-in-up { animation: fadeInUp .8s cubic-bezier(.16,1,.3,1) forwards; opacity: 0; transform: translateY(20px); }
+}
+@keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
